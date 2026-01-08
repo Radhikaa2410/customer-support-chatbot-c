@@ -1,0 +1,17 @@
+16
+refund|Your refund request has been received. It is currently being processed.|Refunds usually take 3–5 business days depending on your bank.|0
+refund status|Your refund is under review. You will be notified shortly.|Check your email/SMS for the latest update on your refund.|0
+money not received|Your refund has been processed from our side.|Please wait 24–48 hours for it to reflect in your bank account.|0
+delivery|You can return your product within the allowed return period.|Pack the item properly and attach the return label if provided.|1
+delivery status|Your order is on the way.|Track your order using the tracking ID sent to your phone.|1
+where is my order|Your order is currently in transit.|Please check the tracking link for real-time updates.|1
+order delayed|We are sorry your delivery is delayed.|Sometimes delays occur due to logistics or weather issues.|1
+payment|Your payment did not go through.|Try using another payment method or check your internet connection.|2
+payment pending|Your payment is pending verification.|Wait a few minutes; sometimes banks take longer to confirm.|2
+double payment|We’ve detected duplicate payment attempts.|Incorrect duplicate payments are automatically refunded within 48 hours.|2
+password|You can reset your password using the 'Forgot Password' option.|Use a strong password with letters, numbers, and symbols.|3
+account blocked|Your account has been temporarily locked.|Try resetting your password or contact support.|3
+update email|You can update your email from your account settings.|Make sure to verify the new email after updating.|3
+login issue|We’re unable to log you in at the moment.|Try clearing cache/cookies or resetting your password.|3
+hello|Hello! How can I assist you today?|You can ask about delivery, refunds, payments, or account help.|4
+return|call the customer care support |customer care number : 1234567|5

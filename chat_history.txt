@@ -1,0 +1,6 @@
+
+--- Chat Start [11:45:34] ---
+[11:45:34] You: deliveryy
+[11:45:34] Bot: You can return your product within the allowed return period. (Delivery)
+[11:45:38] You: exit
+[11:45:38] Bot: Thank you for chatting!
